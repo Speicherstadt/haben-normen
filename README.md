@@ -7,4 +7,10 @@
 
 Die Historie zeigt, wann sich eine Seite geändert hat. Haben liest den Spiegel in `scripts/jahreswerte/spiegel.ts`; ist `stand.json` älter als drei Tage, gelten die Seiten dort als nicht erreichbar.
 
+## Wie der Spiegel entsteht
+
+[`spiegel.py`](spiegel.py) (Python 3, nur Standardbibliothek) liest die URLs aus `normen.json` auf `main` von Haben, ruft die Seiten ohne Weiterleitung ab und committet sie samt `stand.json` in einem Commit über die Git-Data-API von GitHub. Es läuft täglich um 03:40 Uhr als CronJob im Kubernetes-Cluster von Thomas Baumeister, als Kopie dieser Datei: Der Job lädt das Skript nicht von hier. Änderungen deshalb zuerst hier, danach wird die Kopie im Cluster nachgezogen.
+
+Ohne Push zum Ausprobieren: `python3 spiegel.py --nach <ordner>`.
+
 Die Texte sind amtliche Werke (§ 5 UrhG), Quelle ist gesetze-im-internet.de, ein Angebot des Bundesministeriums der Justiz.
