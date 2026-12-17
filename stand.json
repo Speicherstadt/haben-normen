@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "abgerufen": "2026-12-16T02:40:01Z",
+  "abgerufen": "2026-12-17T02:40:01Z",
   "quelle": "https://raw.githubusercontent.com/Speicherstadt/haben/main/scripts/jahreswerte/normen.json",
   "seiten": {
     "https://www.gesetze-im-internet.de/ustg_1980/__13b.html": {
@@ -218,12 +218,6 @@
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/bgb/__288.html",
       "sha256": "e64e5ca1b8baa78f7346ac168226ee8f6d50f9b1fa348d07262b1ffce53cfc35"
-    },
-    "https://www.gesetze-im-internet.de/sgb_4/__20.html": {
-      "status": 200,
-      "content_type": "text/html",
-      "datei": "www.gesetze-im-internet.de/sgb_4/__20.html",
-      "sha256": "8ce076cd78d68ecf241c0267c82b6141a749f99c3c71731fe672b11b6ddc25c7"
     },
     "https://www.gesetze-im-internet.de/svbezgrv_2026/": {
       "status": 200,
