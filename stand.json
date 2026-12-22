@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "abgerufen": "2026-12-21T02:40:01Z",
+  "abgerufen": "2026-12-22T02:40:01Z",
   "quelle": "https://raw.githubusercontent.com/Speicherstadt/haben/main/scripts/jahreswerte/normen.json",
   "seiten": {
     "https://www.gesetze-im-internet.de/ustg_1980/__13b.html": {
@@ -93,6 +93,12 @@
       "datei": "www.gesetze-im-internet.de/estg/__32a.html",
       "sha256": "053bfcfc2ba961a3013eb631921957ce8a50ec3e4347bb6f0c2befaf765e0f50"
     },
+    "https://www.gesetze-im-internet.de/estg/__35.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "datei": "www.gesetze-im-internet.de/estg/__35.html",
+      "sha256": "19911da16168dff1054493928501346b305fd226a49e9e30917c72f80d08b661"
+    },
     "https://www.gesetze-im-internet.de/estg/__41.html": {
       "status": 200,
       "content_type": "text/html",
@@ -122,6 +128,30 @@
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/gewstg/__36.html",
       "sha256": "2d686dad5c5e579b98fc1f16d116a55dee2f1771f01b705308ccf7e812934bc8"
+    },
+    "https://www.gesetze-im-internet.de/gewstg/__9.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "datei": "www.gesetze-im-internet.de/gewstg/__9.html",
+      "sha256": "5c93e3e838d08265da9818982c3174bec0bc317d973d2c15dbbd456c7e9d2ddd"
+    },
+    "https://www.gesetze-im-internet.de/gewstg/__10a.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "datei": "www.gesetze-im-internet.de/gewstg/__10a.html",
+      "sha256": "24df3ff38ffc0adff4da697aa3d2c15255cf18c86f94d88286aaf4c0087ad340"
+    },
+    "https://www.gesetze-im-internet.de/gewstg/__11.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "datei": "www.gesetze-im-internet.de/gewstg/__11.html",
+      "sha256": "46828d9b0262292dad64eac95bb490ca94daa2257a604ca5d674b1c0e3022598"
+    },
+    "https://www.gesetze-im-internet.de/gewstdv_1955/__25.html": {
+      "status": 200,
+      "content_type": "text/html",
+      "datei": "www.gesetze-im-internet.de/gewstdv_1955/__25.html",
+      "sha256": "7fa141e157520695e52b700e2d5afe81f0a949c9c0f5a14f8b31183749f81e89"
     },
     "https://www.gesetze-im-internet.de/ao_1977/__146a.html": {
       "status": 200,
