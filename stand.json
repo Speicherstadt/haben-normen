@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "abgerufen": "2026-12-28T02:40:01Z",
+  "abgerufen": "2026-12-29T02:40:01Z",
   "quelle": "https://raw.githubusercontent.com/Speicherstadt/haben/main/scripts/jahreswerte/normen.json",
   "seiten": {
     "https://www.gesetze-im-internet.de/ustg_1980/__13b.html": {
@@ -13,7 +13,7 @@
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/ustg_1980/__14.html",
-      "sha256": "ea479e0e6088f5f12a8453eceb145c1a59ef9861803a2c2eea12775d44360eb7"
+      "sha256": "f091f071ae8ad3b2c599cd345da55b407dfed4d0c47bed41d2702b4d3de59cad"
     },
     "https://www.gesetze-im-internet.de/ustg_1980/__17.html": {
       "status": 200,
@@ -61,31 +61,31 @@
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/estg/__4.html",
-      "sha256": "ec16328e3f73abceb420513f9124e3688c728c5af435e863bfedfcf4f2d59434"
+      "sha256": "8ea436b17e78396db21c1164dc63bfaa058a02415e69ef4df4abf5b1c4509f6f"
     },
     "https://www.gesetze-im-internet.de/estg/__6.html": {
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/estg/__6.html",
-      "sha256": "7888cea55ee179f051c84a3dd9cee5d48871e33b3789d28e0fa18a509e40e40f"
+      "sha256": "1218bf80d94b21557b263ba29becafb6e7fde1d906311697d3a269fdd5e88f8d"
     },
     "https://www.gesetze-im-internet.de/estg/__7.html": {
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/estg/__7.html",
-      "sha256": "6a9a7530293debb0ba9a1cdff44c86ea1c50bd1115b6850a0ed29edf23a352f4"
+      "sha256": "b3aa41e35a73f13da324763083b8638b446e655c36328d0583d015eb3446f9b8"
     },
     "https://www.gesetze-im-internet.de/estg/__7g.html": {
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/estg/__7g.html",
-      "sha256": "3723132d1cdfb871abc22e3729c63f79ddc7e09c6b2750f66f92aca73ed39348"
+      "sha256": "3c60c4fb1ecb5632fab32a132c50d6b873324442269fed4241c34837ef79b0e0"
     },
     "https://www.gesetze-im-internet.de/estg/__9.html": {
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/estg/__9.html",
-      "sha256": "82ce506e5bebc2a7b9964e715fa898bc06d4eba0602e62d24606b2e6b49e23bb"
+      "sha256": "8c040dfa9474cd457e396922be65fa8424471db157e99b0a182ffabb36207fea"
     },
     "https://www.gesetze-im-internet.de/estg/__32a.html": {
       "status": 200,
@@ -103,13 +103,13 @@
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/estg/__41.html",
-      "sha256": "16ff58d18ef4bfa619e4734cc78501a2d5eb87451d3c8f0795b2b63ed7ad3bd6"
+      "sha256": "b5bdac0735b56bd19f2b53fc0a40b501f2d45c83b9231d71c0012edf5c184543"
     },
     "https://www.gesetze-im-internet.de/estg/__45a.html": {
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/estg/__45a.html",
-      "sha256": "8d62815e50090d56e837e8560809bcd77912b1b146cb0dbb9f0bb246a07257bb"
+      "sha256": "7baba305cefffda92fc965d84764d9a788e877114b3449c245e55ca3beec59f5"
     },
     "https://www.gesetze-im-internet.de/gewstg/__8.html": {
       "status": 200,
@@ -127,13 +127,13 @@
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/gewstg/__36.html",
-      "sha256": "2d686dad5c5e579b98fc1f16d116a55dee2f1771f01b705308ccf7e812934bc8"
+      "sha256": "854a6d3a651a7222491d4e866d11bb583af938f1d6222d2120075ba5706d4637"
     },
     "https://www.gesetze-im-internet.de/gewstg/__9.html": {
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/gewstg/__9.html",
-      "sha256": "5c93e3e838d08265da9818982c3174bec0bc317d973d2c15dbbd456c7e9d2ddd"
+      "sha256": "cd339fbcee363a29490dbe3927a2a220841c10d1b2ac2b9bb8fe439be052490f"
     },
     "https://www.gesetze-im-internet.de/gewstg/__10a.html": {
       "status": 200,
