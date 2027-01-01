@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "abgerufen": "2026-12-31T02:40:01Z",
+  "abgerufen": "2027-01-01T02:40:01Z",
   "quelle": "https://raw.githubusercontent.com/Speicherstadt/haben/main/scripts/jahreswerte/normen.json",
   "seiten": {
     "https://www.gesetze-im-internet.de/ustg_1980/__13b.html": {
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/ustg_1980/__13b.html",
-      "sha256": "edd8c2e8992e24eb771e5d261eea2c742740cf56f6463b6dd9d61a2b674da145"
+      "sha256": "fdcd855b45213f1eec37fa6d09cbadb6ece6bfae3f8f0c45f496887dedaf443c"
     },
     "https://www.gesetze-im-internet.de/ustg_1980/__14.html": {
       "status": 200,
@@ -25,7 +25,7 @@
       "status": 200,
       "content_type": "text/html",
       "datei": "www.gesetze-im-internet.de/ustg_1980/__18.html",
-      "sha256": "17daf6ad5eedac838be45dc0c823ef631394a9346781545c7ddb5f35a34eb135"
+      "sha256": "6a132533939ad0e2006db4e49ec9ed1d4fbfe293d3554ceb6954a930fd8c9137"
     },
     "https://www.gesetze-im-internet.de/ustg_1980/__18a.html": {
       "status": 200,
@@ -249,13 +249,13 @@
       "datei": "www.gesetze-im-internet.de/bgb/__288.html",
       "sha256": "e64e5ca1b8baa78f7346ac168226ee8f6d50f9b1fa348d07262b1ffce53cfc35"
     },
-    "https://www.gesetze-im-internet.de/svbezgrv_2026/": {
+    "https://www.gesetze-im-internet.de/svbezgrv_2027/": {
       "status": 200,
       "content_type": "text/html",
-      "datei": "www.gesetze-im-internet.de/svbezgrv_2026/index.html",
-      "sha256": "2d6150535303810e7575cbfe8070c117ab55e51212004c384a3d7b22ff5d5112"
+      "datei": "www.gesetze-im-internet.de/svbezgrv_2027/index.html",
+      "sha256": "f8e9997a28631000bb687dbfd25bc2c4e23bb76cffa1bb93806a959c1b3b3422"
     },
-    "https://www.gesetze-im-internet.de/svbezgrv_2027/": {
+    "https://www.gesetze-im-internet.de/svbezgrv_2028/": {
       "status": 404,
       "content_type": "text/html; charset=iso-8859-1"
     }
